@@ -7,12 +7,16 @@ authors = [{ name = "Jiawen Yan", email = "jy3680@columbia.edu" }]
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "pandas>=3.1.2",
+    "requests>=2.34.2",
+]
 
 [dependency-groups]
 dev = [
     "pytest>=9.0",
     "pytest-cov>=7.1",
+    "pytest-mock>=3.17.0",
 ]
 docs = [
     "myst-nb>=1.4",
